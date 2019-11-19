@@ -16,3 +16,5 @@ Imagine that we want to request the title of an article, the publication date, a
 
 http://drupal.domvp.xyz/jsonapi/node/article/?filter[titleFilter][condition][path]=title&filter[titleFilter][condition][value]=test
 
+# Query by author
+http://drupal.domvp.xyz/jsonapi/node/article/?filter[ourAuthor][condition][path]=uid.name&filter[ourAuthor][condition][value]=user
