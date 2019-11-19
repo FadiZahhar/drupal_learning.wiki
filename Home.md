@@ -11,3 +11,8 @@ JSON:API calls this feature sparse fieldsets. In order to communicate to our Dru
 
 Imagine that we want to request the title of an article, the publication date, and the name of the author. We learned in a previous tutorial that we can get both the article and the author by using the include parameter. We can do so by issuing the following request:
 
+
+#Doing a filter in the api
+
+http://drupal.domvp.xyz/jsonapi/node/article/?filter[titleFilter][condition][path]=title&filter[titleFilter][condition][value]=test
+
